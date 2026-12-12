@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3f53e0">
+<meta name="description" content="Daily training, diet, skin care and progress tracker">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Health">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Health Tracker</title>
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/today">Health Tracker</a>
+  <nav>
+    <a href="#/today" data-view="today"><i aria-hidden="true">🏠</i><span>Today</span></a>
+    <a href="#/week" data-view="week"><i aria-hidden="true">🗓️</i><span>Week</span></a>
+    <a href="#/progress" data-view="progress"><i aria-hidden="true">📈</i><span>Progress</span></a>
+    <a href="#/plan" data-view="plan"><i aria-hidden="true">📘</i><span>Plan</span></a>
+    <a href="#/settings" data-view="settings"><i aria-hidden="true">⚙️</i><span>Settings</span></a>
+  </nav>
+  <button id="install-btn" class="btn sm install" hidden>⬇️ Install app</button>
+  <span id="sync-badge" class="badge">Local only</span>
+</header>
+<main id="view"><p class="muted">Loading…</p></main>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

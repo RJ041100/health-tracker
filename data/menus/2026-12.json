@@ -1,0 +1,326 @@
+{
+  "menu_id": "2026-12",
+  "label": "December 2026",
+  "valid_from": "2026-12-01",
+  "valid_to": "2026-12-31",
+  "source": "Mess Menu December'2026 - Menu.pdf",
+  "days": {
+    "Monday": {
+      "post_workout": {
+        "items": [
+          "40 g dry soya chunks, kettle-boiled (prep the night before) + lemon & chaat masala"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "1 aloo paratha",
+          "curd",
+          "big bowl boiled sprouts",
+          "orange",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "sambhara salad",
+          "1.5 katori soya chunks curry",
+          "1 katori tomato dal",
+          "lauki chana",
+          "2 rotis",
+          "0.5 scoop jeera rice",
+          "buttermilk"
+        ],
+        "room_items": [],
+        "phase2_cut": "Remove 0.5 scoop jeera rice if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "green salad",
+          "1.5 katori dal panchratni",
+          "0.5 katori methi matar (drain cream gravy)",
+          "2 rotis",
+          "plain tomato soup"
+        ],
+        "room_items": []
+      }
+    },
+    "Tuesday": {
+      "post_workout": {
+        "items": [
+          "100 g low-fat paneer cubes + chaat masala"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "1 bowl pongal",
+          "1 tsp peanut chutney",
+          "banana",
+          "plain milk"
+        ],
+        "room_items": [
+          "150 g low-fat curd"
+        ]
+      },
+      "lunch": {
+        "mess_items": [
+          "green salad",
+          "1.5 katori white matar",
+          "1 katori dal palak",
+          "shahi paneer (fish out pieces, leave gravy)",
+          "2 rotis",
+          "curd"
+        ],
+        "room_items": []
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "sambhara salad",
+          "1 katori dal makhani (light)",
+          "veg Jaipuri",
+          "2 rotis"
+        ],
+        "room_items": [
+          "40 g kettle-boiled soya chunks"
+        ]
+      }
+    },
+    "Wednesday": {
+      "post_workout": {
+        "items": [
+          "40 g dry soya chunks, kettle-boiled (prep the night before) + lemon & chaat masala"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "1-2 puris",
+          "0.5 katori aloo sabji",
+          "big bowl boiled sprouts",
+          "watermelon",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "carrot-cucumber salad",
+          "1.5 katori mix dal",
+          "sarson saag",
+          "1 bowl kadhi (max 1 pakoda)",
+          "2 rotis",
+          "buttermilk"
+        ],
+        "room_items": []
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "sambhara salad",
+          "1.5 katori aloo chana",
+          "1 katori mix dal",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Thursday": {
+      "post_workout": {
+        "items": [
+          "100 g low-fat paneer cubes + chaat masala"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "3 idlis",
+          "2 katori sambar",
+          "orange",
+          "plain milk"
+        ],
+        "room_items": [
+          "150 g low-fat curd"
+        ]
+      },
+      "lunch": {
+        "mess_items": [
+          "kachumbar salad",
+          "1.5 katori kala chana",
+          "1 katori dal tadka",
+          "baingan",
+          "2 rotis",
+          "0.5 scoop jeera rice",
+          "curd"
+        ],
+        "room_items": [],
+        "phase2_cut": "Remove 0.5 scoop jeera rice if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "mix salad",
+          "achari paneer (fish out pieces, leave oil)",
+          "1.5 katori urad dal",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Friday": {
+      "post_workout": {
+        "items": [
+          "40 g dry soya chunks, kettle-boiled (prep the night before) + lemon & chaat masala"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "2-3 moong cheela",
+          "green chutney",
+          "guava",
+          "plain milk"
+        ],
+        "room_items": [
+          "150 g low-fat curd"
+        ]
+      },
+      "lunch": {
+        "mess_items": [
+          "mix green salad",
+          "1.5 katori mix kathod",
+          "1 katori sambhar",
+          "gobi fry (light)",
+          "2 rotis",
+          "buttermilk"
+        ],
+        "room_items": []
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "onion-tomato salad",
+          "1.5 bowl bhaji",
+          "2 plain pav (no butter)",
+          "raita"
+        ],
+        "room_items": [
+          "100 g low-fat paneer OR 40 g kettle-boiled soya chunks"
+        ]
+      }
+    },
+    "Saturday": {
+      "post_workout": {
+        "items": [
+          "100 g low-fat paneer cubes + chaat masala"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "1 plate tari poha (no sev)",
+          "big bowl boiled chana",
+          "papaya",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "onion salad",
+          "1.5 katori chhole",
+          "1 katori arhar dal",
+          "1 bhatura"
+        ],
+        "room_items": [
+          "plain buttermilk or curd"
+        ]
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "plain boiled corn (mess) OR 1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "kachumbar salad",
+          "paneer angara (fish out pieces, leave gravy)",
+          "1.5 katori dal tadka",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Sunday": {
+      "post_workout": {
+        "items": [
+          "40 g dry soya chunks, kettle-boiled (prep the night before) + lemon & chaat masala (with or before breakfast)"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "1 plain/onion dosa",
+          "2 katori sambhar",
+          "banana",
+          "plain milk"
+        ],
+        "room_items": [
+          "150 g low-fat curd"
+        ]
+      },
+      "lunch": {
+        "mess_items": [
+          "mix salad",
+          "1.5 katori rajma",
+          "1 katori dal fry",
+          "2 rotis",
+          "0.5 scoop pudina rice",
+          "curd"
+        ],
+        "room_items": [],
+        "phase2_cut": "Remove 0.5 scoop pudina rice if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "sprout salad",
+          "1.5 katori arhar dal",
+          "aloo palak",
+          "2 rotis",
+          "1 jalebi (weekly treat)"
+        ],
+        "room_items": [
+          "100 g low-fat paneer"
+        ]
+      }
+    }
+  }
+}

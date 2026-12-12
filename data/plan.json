@@ -1,0 +1,673 @@
+{
+  "meta": {
+    "plan_name": "22-Week Fat-Loss, Fitness & Skin Compilation",
+    "version": "2.2-dairy-soya-protein",
+    "start_date": "2026-12-14",
+    "target_date": "2027-05-16",
+    "total_weeks": 22,
+    "timezone": "Asia/Kolkata"
+  },
+  "profile": {
+    "height_cm": 165,
+    "start_weight_kg": 83.0,
+    "goal_weight_kg_stretch": 68.0,
+    "goal_weight_kg_realistic": [
+      69.0,
+      71.0
+    ],
+    "start_bmi": 30.5
+  },
+  "nutrition_config": {
+    "phases": [
+      {
+        "phase": 1,
+        "weeks": [
+          1,
+          10
+        ],
+        "weight_range_kg": [
+          83.0,
+          76.0
+        ],
+        "estimated_real_tdee_kcal": [
+          2450,
+          2600
+        ],
+        "target_intake_kcal": [
+          1800,
+          1900
+        ],
+        "calorie_floor_kcal": 1700,
+        "mess_oil_buffer_kcal": 150,
+        "macros_g": {
+          "protein": [
+            115,
+            125
+          ],
+          "fats": [
+            55,
+            65
+          ],
+          "carbs": [
+            190,
+            215
+          ]
+        },
+        "active_weeks": [
+          1,
+          9
+        ]
+      },
+      {
+        "phase": "maintenance_reset",
+        "weeks": [
+          10,
+          11
+        ],
+        "duration_weeks": 1,
+        "target_intake_kcal": [
+          2250,
+          2350
+        ],
+        "macros_g": {
+          "protein": [
+            115,
+            125
+          ]
+        },
+        "purpose": "Reset systemic fatigue and hunger hormones",
+        "active_weeks": [
+          10,
+          10
+        ]
+      },
+      {
+        "phase": 2,
+        "weeks": [
+          11,
+          22
+        ],
+        "weight_range_kg": [
+          76.0,
+          68.0
+        ],
+        "estimated_real_tdee_kcal": [
+          2250,
+          2400
+        ],
+        "target_intake_kcal": [
+          1700,
+          1800
+        ],
+        "calorie_floor_kcal": 1700,
+        "mess_oil_buffer_kcal": 150,
+        "macros_g": {
+          "protein": [
+            115,
+            125
+          ],
+          "fats": [
+            50,
+            60
+          ],
+          "carbs": [
+            175,
+            195
+          ]
+        },
+        "active_weeks": [
+          11,
+          22
+        ]
+      }
+    ],
+    "daily_meal_slots": [
+      {
+        "id": "post_workout",
+        "time": "06:45",
+        "label": "Post-Workout Protein",
+        "est_kcal": [
+          140,
+          180
+        ],
+        "est_protein_g": [
+          18,
+          22
+        ]
+      },
+      {
+        "id": "breakfast",
+        "time": "08:00",
+        "label": "Breakfast",
+        "est_kcal": [
+          420,
+          460
+        ],
+        "est_protein_g": [
+          20,
+          24
+        ]
+      },
+      {
+        "id": "lunch",
+        "time": "13:00",
+        "label": "Lunch",
+        "est_kcal": [
+          560,
+          600
+        ],
+        "est_protein_g": [
+          26,
+          30
+        ]
+      },
+      {
+        "id": "afternoon_snack",
+        "time": "16:30",
+        "label": "Afternoon Protein / Anti-Stress Slot",
+        "est_kcal": [
+          190,
+          230
+        ],
+        "est_protein_g": [
+          14,
+          20
+        ]
+      },
+      {
+        "id": "dinner",
+        "time": "20:00",
+        "label": "Dinner",
+        "est_kcal": [
+          480,
+          520
+        ],
+        "est_protein_g": [
+          22,
+          26
+        ]
+      }
+    ],
+    "rules": {
+      "water_liters_min": 3.5,
+      "steps_target": 12000,
+      "drinks_allowed": [
+        "water",
+        "buttermilk",
+        "plain_milk",
+        "unsweetened_tea_coffee"
+      ],
+      "weekly_treat_limit": 1,
+      "weekly_outside_meal_limit": 1,
+      "approved_outside_options": [
+        "paneer_tikka",
+        "chana_chaat",
+        "idli_dosa",
+        "dal_roti"
+      ],
+      "gravy_rule": "Fish out paneer/soya/legume solids and leave oil- or cream-heavy gravies behind.",
+      "stress_eating_protocol": [
+        "Drink 1 full glass of water",
+        "Take a 5-minute walk away from desk",
+        "If still hungry: 30 g roasted chana + 1 fruit"
+      ]
+    },
+    "room_stock": {
+      "fridge": [
+        "plain_greek_yogurt_or_high_protein_curd_200g_daily",
+        "low_fat_toned_curd_or_greek_yogurt",
+        "vacuum_packed_low_fat_paneer_200g_packs",
+        "plain_buttermilk"
+      ],
+      "kettle": [
+        "dry_soya_chunks_40g_portions"
+      ],
+      "pantry": [
+        "roasted_chana",
+        "roasted_makhana",
+        "fresh_fruits_apple_guava_banana",
+        "chaat_or_peri_peri_masala"
+      ]
+    },
+    "adjustment_triggers": [
+      {
+        "condition": "weekly_avg_loss_kg < 0.5 for 2 consecutive weeks",
+        "action_step_1": "Remove remaining 0.5 scoop lunch rice on Mon/Thu/Sun",
+        "action_step_2": "If still slow, add 15 min easy evening cardio",
+        "hard_limit": "Never drop below 1,700 kcal/day"
+      },
+      {
+        "condition": "weekly_avg_loss_kg > 1.0 for 3+ weeks OR dizziness/exhaustion/falling run pace",
+        "action": "Add 1 roti/day and 1 extra rest day; allow target date to shift by 2-3 weeks"
+      }
+    ]
+  },
+  "workout_library": {
+    "warmup_5min": [
+      "Hip-flexor stretches",
+      "Thoracic extensions",
+      "Glute bridges"
+    ],
+    "rotation_rule": {
+      "odd_weeks": {
+        "Monday": "A",
+        "Wednesday": "B",
+        "Friday": "A"
+      },
+      "even_weeks": {
+        "Monday": "B",
+        "Wednesday": "A",
+        "Friday": "B"
+      }
+    },
+    "progression_rules": {
+      "weeks_1_2": "Use light loads to learn technique; verify goblet squat and RDL form with trainer",
+      "method": "double_progression",
+      "load_increment_kg": {
+        "dumbbells": [
+          1.0,
+          2.0
+        ],
+        "machines": [
+          2.5,
+          5.0
+        ]
+      },
+      "rest_seconds": [
+        60,
+        90
+      ],
+      "injury_swap_rule": "If knee, shin, or Achilles pain lasts > 2 days, swap run for stationary cycling or incline walking"
+    },
+    "workouts": {
+      "A": [
+        {
+          "exercise": "Goblet squat",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exercise": "Dumbbell bench press",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exercise": "Lat pulldown",
+          "sets": 3,
+          "reps": "10-12"
+        },
+        {
+          "exercise": "Dumbbell Romanian deadlift",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exercise": "Seated dumbbell shoulder press",
+          "sets": 2,
+          "reps": "10-12"
+        },
+        {
+          "exercise": "Plank",
+          "sets": 3,
+          "reps": "30-45s"
+        }
+      ],
+      "B": [
+        {
+          "exercise": "Leg press",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exercise": "Seated cable row",
+          "sets": 3,
+          "reps": "10-12"
+        },
+        {
+          "exercise": "Incline dumbbell press",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exercise": "Split squat / walking lunge",
+          "sets": 2,
+          "reps": "10/leg"
+        },
+        {
+          "exercise": "Face pull / rear-delt fly",
+          "sets": 2,
+          "reps": "12-15"
+        },
+        {
+          "exercise": "Dead bug / leg raise",
+          "sets": 3,
+          "reps": "10-12"
+        }
+      ]
+    }
+  },
+  "skincare_config": {
+    "rollout_by_week": [
+      {
+        "weeks": [
+          1,
+          1
+        ],
+        "am_actives": [],
+        "pm_schedule": "cleanser_moisturizer_only"
+      },
+      {
+        "weeks": [
+          2,
+          2
+        ],
+        "am_actives": [
+          "niacinamide_5pct"
+        ],
+        "pm_schedule": "niacinamide_5pct_nightly"
+      },
+      {
+        "weeks": [
+          3,
+          5
+        ],
+        "am_actives": [
+          "niacinamide_5pct"
+        ],
+        "pm_schedule": "bha_2pct_tue_sat_else_niacinamide"
+      },
+      {
+        "weeks": [
+          6,
+          12
+        ],
+        "am_actives": [
+          "niacinamide_5pct"
+        ],
+        "pm_schedule": "bha_2pct_tue_sat_azelaic_10pct_thu_else_niacinamide"
+      },
+      {
+        "weeks": [
+          13,
+          22
+        ],
+        "am_actives": [
+          "niacinamide_5pct"
+        ],
+        "pm_schedule": "consult_dermatologist_for_adapalene_0.1pct"
+      }
+    ],
+    "daily_steps": {
+      "pre_workout_0600": [
+        "Plain water rinse",
+        "Sweat-resistant gel SPF 50 (only from March-May when early UV rises)"
+      ],
+      "am_post_shower_0730": [
+        "Gentle acid-free gel/foaming cleanser (e.g., Cetaphil Oily / Simple Refreshing)",
+        "Niacinamide 5% serum (from Week 2)",
+        "Oil-free gel moisturizer",
+        "Sunscreen SPF 50 PA+++/++++ (2 finger-lengths face + neck; reapply at noon if outdoors)",
+        "Lip balm with SPF"
+      ],
+      "pm_2200": [
+        "Gentle acid-free gel/foaming cleanser",
+        "Nightly active per rollout_by_week & weekday",
+        "Oil-free gel moisturizer",
+        "Plain lip balm"
+      ]
+    },
+    "safety_rules": [
+      "Patch test each new product for 2 days",
+      "Wash face at most 2x/day; no physical scrubs or harsh soap",
+      "If stinging or redness occurs, stop BHA for 1 week then restart at 2 nights/week",
+      "Change pillowcase twice weekly (Sunday & Wednesday)",
+      "Take progress photo every 4 weeks in identical lighting"
+    ],
+    "pm_schedule_definitions": {
+      "cleanser_moisturizer_only": {
+        "default": null
+      },
+      "niacinamide_5pct_nightly": {
+        "default": "Niacinamide 5%"
+      },
+      "bha_2pct_tue_sat_else_niacinamide": {
+        "default": "Niacinamide 5%",
+        "Tuesday": "BHA 2% serum",
+        "Saturday": "BHA 2% serum"
+      },
+      "bha_2pct_tue_sat_azelaic_10pct_thu_else_niacinamide": {
+        "default": "Niacinamide 5%",
+        "Tuesday": "BHA 2% serum",
+        "Saturday": "BHA 2% serum",
+        "Thursday": "Azelaic acid 10%"
+      },
+      "consult_dermatologist_for_adapalene_0.1pct": {
+        "default": "Niacinamide 5%",
+        "Tuesday": "BHA 2% serum",
+        "Saturday": "BHA 2% serum",
+        "Thursday": "Azelaic acid 10%",
+        "note": "Continue the weeks 6-12 routine; see a dermatologist about adapalene 0.1%."
+      }
+    }
+  },
+  "daily_micro_habits": [
+    {
+      "id": "hourly_walk",
+      "interval_min": 60,
+      "action": "2-3 min walk away from desk"
+    },
+    {
+      "id": "eye_rule",
+      "interval_min": 20,
+      "action": "20-20-20 eye rule (20 ft away for 20 sec)"
+    },
+    {
+      "id": "sleep_target",
+      "hours": 8.0,
+      "note": "Protect sleep to prevent cortisol-driven stress eating"
+    }
+  ],
+  "tracking_schema": {
+    "daily_log_fields": [
+      {
+        "field": "date",
+        "type": "YYYY-MM-DD"
+      },
+      {
+        "field": "morning_weight_kg",
+        "type": "float"
+      },
+      {
+        "field": "workout_completed",
+        "type": "boolean"
+      },
+      {
+        "field": "run_distance_km",
+        "type": "float"
+      },
+      {
+        "field": "steps",
+        "type": "integer"
+      },
+      {
+        "field": "mess_adherence",
+        "type": "boolean"
+      },
+      {
+        "field": "water_liters",
+        "type": "float",
+        "target": 3.5
+      },
+      {
+        "field": "sleep_hours",
+        "type": "float",
+        "target": 8.0
+      },
+      {
+        "field": "skin_am_done",
+        "type": "boolean"
+      },
+      {
+        "field": "skin_pm_done",
+        "type": "boolean"
+      },
+      {
+        "field": "stress_eating_episode",
+        "type": "boolean"
+      },
+      {
+        "field": "outside_food",
+        "type": "boolean"
+      }
+    ],
+    "periodic_checks": {
+      "waist_navel_cm": "every_2_weeks",
+      "progress_photos": "every_4_weeks",
+      "blood_tests_baseline": [
+        "CBC (haemoglobin)",
+        "Serum Ferritin",
+        "Fasting Glucose",
+        "Fasting Insulin (HOMA-IR)",
+        "HbA1c",
+        "Lipid Profile",
+        "Liver Function Tests (LFT)",
+        "TSH",
+        "Vitamin D",
+        "Vitamin B12",
+        "Blood Pressure"
+      ],
+      "blood_tests_repeat_date": "2027-03-14"
+    },
+    "milestones": [
+      {
+        "week": 4,
+        "date": "2027-01-10",
+        "target_weight_kg": 79.5,
+        "check": "Waist -3 to 4 cm"
+      },
+      {
+        "week": 8,
+        "date": "2027-02-07",
+        "target_weight_kg": 77.0,
+        "check": "Progress photos"
+      },
+      {
+        "week": 10,
+        "date": "2027-02-21",
+        "target_weight_kg": 75.5,
+        "check": "1-week maintenance reset (~2,300 kcal)"
+      },
+      {
+        "week": 13,
+        "date": "2027-03-14",
+        "target_weight_kg": 74.0,
+        "check": "Repeat blood tests; check UV for pre-run SPF"
+      },
+      {
+        "week": 17,
+        "date": "2027-04-11",
+        "target_weight_kg": 71.0,
+        "check": "Progress photos"
+      },
+      {
+        "week": 22,
+        "date": "2027-05-16",
+        "target_weight_kg": 68.0,
+        "check": "Goal review (68-71 kg); transition to maintenance or lean bulk"
+      }
+    ]
+  },
+  "weekly_schedule": {
+    "Monday": {
+      "training": {
+        "time": "06:00",
+        "type": "strength",
+        "session": "Gym (Workout A odd wks / B even wks) + optional 15 min incline walk",
+        "duration_min": 60,
+        "warmup_required": true
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "Niacinamide 5%",
+        "hygiene_task": null
+      }
+    },
+    "Tuesday": {
+      "training": {
+        "time": "06:00",
+        "type": "cardio_easy",
+        "session": "Easy Run: 4-5 km at conversational pace",
+        "duration_min": 35,
+        "warmup_required": true
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "BHA 2% serum",
+        "hygiene_task": null
+      }
+    },
+    "Wednesday": {
+      "training": {
+        "time": "06:00",
+        "type": "strength",
+        "session": "Gym (Workout B odd wks / A even wks) + optional 15 min incline walk",
+        "duration_min": 60,
+        "warmup_required": true
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "Niacinamide 5%",
+        "hygiene_task": "Change pillowcase"
+      }
+    },
+    "Thursday": {
+      "training": {
+        "time": "06:00",
+        "type": "cardio_intervals",
+        "session": "Intervals: 1 km easy -> 5-6 x 400 m hard (90 s walk) -> 1 km easy (+1 rep every 2 wks, max 10)",
+        "duration_min": 35,
+        "warmup_required": true
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "Niacinamide 5% (Weeks 3-5) -> Azelaic Acid 10% (Weeks 6+)",
+        "hygiene_task": null
+      }
+    },
+    "Friday": {
+      "training": {
+        "time": "06:00",
+        "type": "strength",
+        "session": "Gym (Workout A odd wks / B even wks)",
+        "duration_min": 55,
+        "warmup_required": true
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "Niacinamide 5%",
+        "hygiene_task": null
+      }
+    },
+    "Saturday": {
+      "training": {
+        "time": "06:00",
+        "type": "cardio_long",
+        "session": "Long Easy Run: 5 km in Week 1, +0.5 km/week capped at 8-10 km",
+        "duration_min": 50,
+        "warmup_required": true
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "BHA 2% serum",
+        "hygiene_task": null
+      }
+    },
+    "Sunday": {
+      "training": {
+        "time": "07:00",
+        "type": "rest",
+        "session": "Full Rest: casual walk or light stretching only",
+        "duration_min": 20,
+        "warmup_required": false
+      },
+      "skincare": {
+        "pm_active_wk3_plus": "Niacinamide 5%",
+        "hygiene_task": "Change pillowcase; compute weekly weight average"
+      }
+    }
+  }
+}

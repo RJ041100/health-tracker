@@ -1,0 +1,3 @@
+# never commit personal logs or backups into the public site repo
+health-log*.json
+*.csv

@@ -1,0 +1,304 @@
+{
+  "menu_id": "YYYY-MM",
+  "label": "Month YYYY",
+  "valid_from": "YYYY-MM-01",
+  "valid_to": "YYYY-MM-DD",
+  "source": "name of the mess menu PDF",
+  "_help": "Copy this file to data/menus/YYYY-MM.json, fill every day, then add an entry to data/menus/index.json. 'items' = generic, 'mess_items' = from the mess, 'room_items' = from your room stock. 'phase2_cut' is optional.",
+  "days": {
+    "Monday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Tuesday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Wednesday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Thursday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Friday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Saturday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    },
+    "Sunday": {
+      "post_workout": {
+        "items": [
+          "<post-workout protein: 100 g low-fat paneer OR 40 g kettle-boiled soya chunks>"
+        ]
+      },
+      "breakfast": {
+        "mess_items": [
+          "<main item + portion>",
+          "<side>",
+          "<fruit>",
+          "plain milk"
+        ],
+        "room_items": []
+      },
+      "lunch": {
+        "mess_items": [
+          "<salad>",
+          "1.5 katori <protein anchor: legume/paneer/soya>",
+          "1 katori <dal>",
+          "<sabzi>",
+          "2 rotis"
+        ],
+        "room_items": [],
+        "phase2_cut": "(optional) what to remove in phase 2 if plateaued"
+      },
+      "afternoon_snack": {
+        "items": [
+          "200 g plain Greek yogurt or high-protein curd",
+          "1 fruit"
+        ]
+      },
+      "dinner": {
+        "mess_items": [
+          "<salad>",
+          "<protein anchor>",
+          "1 katori <dal>",
+          "2 rotis"
+        ],
+        "room_items": []
+      }
+    }
+  }
+}
