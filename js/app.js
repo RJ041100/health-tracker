@@ -288,6 +288,41 @@ async function renderToday() {
     <label class="toggle"><input type="checkbox" data-act="reminders" ${S.getSettings().reminders ? "checked" : ""}><span>Desk reminders while this tab is open (eyes every 20 min, walk every 60 min)</span></label>
   </section>`;
 
+  // ---- tabs: only the selected section is shown
+  const weeklyCard = periodicParts.length ? `<section class="card cat-week"><h3><span class="ico">📏</span>Weekly check</h3>${periodicParts.join("")}</section>` : "";
+  const notesCard = `<section class="card cat-note"><h3><span class="ico">📝</span>Notes</h3><textarea data-act="notes" rows="3" placeholder="How did today go?">${esc(log.notes || "")}</textarea></section>`;
+  const panels = {
+    train: trainingCard,
+    meals: mealsCard,
+    skin: skinCard,
+    log: `<div class="stack">${logCard}${weeklyCard}${notesCard}</div>`,
+    habits: habitsCard,
+  };
+  const mealDone = meals.reduce((a, m) => a + (log.meals?.[m.id] || []).filter((t) => m.items.some((i) => i.text === t)).length, 0);
+  const skinAll = [...skin.pre.map((x) => ["pre", x]), ...skin.am.map((x) => ["am", x]), ...skin.pm.map((x) => ["pm", x])];
+  const skinDone = skinAll.filter(([k, x]) => log.skin?.[k]?.includes(x)).length + (skin.hygiene && log.hygiene_done ? 1 : 0);
+  const skinTotal = skinAll.length + (skin.hygiene ? 1 : 0);
+  const logFields = plan.tracking_schema.daily_log_fields.filter((x) => !HANDLED_ELSEWHERE.has(x.field) && x.type !== "boolean");
+  const logDone = logFields.filter((x) => f[x.field] !== undefined && f[x.field] !== "").length;
+  const tabDefs = [
+    ["train", training.type === "rest" ? "🧘" : training.isRun ? "🏃" : "🏋️", "Training", f.workout_completed ? "✓" : "", f.workout_completed, "cat-train"],
+    ["meals", "🥗", "Meals", `${mealDone}/${mealsTotal}`, mealsTotal && mealDone === mealsTotal, "cat-meal"],
+    ["skin", "✨", "Skin", `${skinDone}/${skinTotal}`, skinTotal && skinDone === skinTotal, "cat-skin"],
+    ["log", "📋", "Log", `${logDone}/${logFields.length}`, logDone === logFields.length, "cat-log", periodicParts.length && (per.waist || per.photo)],
+    ["habits", "🚶", "Habits", String(log.walk_breaks || 0), false, "cat-habit"],
+  ];
+  if (!app.todayTab) {
+    const h = new Date().getHours();
+    app.todayTab = date !== P.todayStr() ? "train" : h < 8 ? "train" : h < 21 ? "meals" : "skin";
+  }
+  const tab = panels[app.todayTab] ? app.todayTab : "train";
+  const tabsHtml = `<div class="tabs" role="tablist" aria-label="Today's sections">${tabDefs.map(([id, ic, label, badge, full, cat, dot]) => `
+    <button class="tab ${cat} ${id === tab ? "active" : ""}" role="tab" id="tab-${id}" aria-selected="${id === tab}" aria-controls="panel-${id}"
+      tabindex="${id === tab ? 0 : -1}" data-act="tab" data-tab="${id}">
+      <span class="tab-ic">${ic}</span><span class="tab-l">${label}</span>
+      ${badge ? `<span class="tab-b ${full ? "full" : ""}">${badge}</span>` : ""}${dot ? `<span class="tab-dot" title="Weekly check due"></span>` : ""}
+    </button>`).join("")}</div>`;
+
   $("#view").innerHTML = `
   <div class="daybar">
     <button class="btn sm" data-act="day" data-d="-1" aria-label="Previous day">‹</button>
@@ -311,18 +346,9 @@ async function renderToday() {
     </div>
   </section>
   ${alerts.map(([lvl, msg]) => `<div class="alert ${lvl}">${msg}</div>`).join("")}
-  <div class="grid today">
-    <div class="stack col-a">
-      ${trainingCard}
-      ${logCard}
-      ${periodicParts.length ? `<section class="card cat-week"><h3><span class="ico">📏</span>Weekly check</h3>${periodicParts.join("")}</section>` : ""}
-      ${habitsCard}
-    </div>
-    <div class="stack col-b">${mealsCard}</div>
-    <div class="stack col-c">
-      ${skinCard}
-      <section class="card cat-note"><h3><span class="ico">📝</span>Notes</h3><textarea data-act="notes" rows="3" placeholder="How did today go?">${esc(log.notes || "")}</textarea></section>
-    </div>
+  ${tabsHtml}
+  <div class="tabpanel" role="tabpanel" id="panel-${tab}" aria-labelledby="tab-${tab}">
+    ${panels[tab]}
   </div>`;
   maybeCelebrate(date, score);
 }
@@ -338,6 +364,14 @@ function updateScore() {
   if (n) n.textContent = `${Math.round((sc || 0) * 100)}%`;
   const minis = $("#minis");
   if (minis) minis.innerHTML = minisHtml(S.getLog(c.date), c.meals);
+  const lb = $('[data-tab="log"] .tab-b');
+  if (lb) {
+    const f = S.getLog(c.date)?.fields || {};
+    const fields = app.plan.tracking_schema.daily_log_fields.filter((x) => !HANDLED_ELSEWHERE.has(x.field) && x.type !== "boolean");
+    const n = fields.filter((x) => f[x.field] !== undefined && f[x.field] !== "").length;
+    lb.textContent = `${n}/${fields.length}`;
+    lb.classList.toggle("full", n === fields.length);
+  }
   maybeCelebrate(c.date, sc);
 }
 
@@ -649,6 +683,11 @@ function onClickOrChange(e) {
   if (act === "today") return go("today", P.todayStr());
   if (act === "week") { app.date = P.addDays(date, 7 * Number(t.dataset.d)); return render(); }
   if (act === "goto") return go("today", t.dataset.date);
+  if (act === "tab") {
+    app.todayTab = t.dataset.tab;
+    render().then(() => $(`#tab-${app.todayTab}`)?.focus({ preventScroll: true }));
+    return;
+  }
   if (act === "plan-menu") { app.planMenu = t.value; return render(); }
 
   const toggleIn = (arr, v, on) => { const s = new Set(arr || []); on ? s.add(v) : s.delete(v); return [...s]; };
@@ -824,7 +863,19 @@ async function boot() {
     return;
   }
   setupInstall();
+  const hdr = $(".top");
+  new ResizeObserver(() => document.documentElement.style.setProperty("--top-h", `${hdr.offsetHeight}px`)).observe(hdr);
   document.addEventListener("click", onClickOrChange);
+  document.addEventListener("keydown", (e) => {
+    const t = e.target.closest?.(".tab");
+    if (!t || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+    const tabs = [...document.querySelectorAll(".tab")];
+    const i = tabs.indexOf(t);
+    const next = e.key === "Home" ? tabs[0] : e.key === "End" ? tabs.at(-1)
+      : tabs[(i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length];
+    e.preventDefault();
+    next.click();
+  });
   document.addEventListener("change", onClickOrChange);
   document.addEventListener("change", (e) => { if (e.target.id === "date" && e.target.value) go("today", e.target.value); });
   window.addEventListener("hashchange", route);

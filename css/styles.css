@@ -364,3 +364,35 @@ nav a.active { background: linear-gradient(135deg, var(--hero-a), var(--hero-b))
 @media (display-mode: standalone) {
   .top { padding-top: calc(0.6rem + env(safe-area-inset-top)); }
 }
+
+/* ================================================================ Today tabs */
+.tabs { position: sticky; top: var(--top-h, 56px); z-index: 4; display: flex; gap: 0.4rem; padding: 0.5rem 0.1rem;
+  margin: 0.2rem 0 0.6rem; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
+  overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { flex: 1 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; position: relative;
+  font: inherit; font-weight: 600; font-size: 0.92rem; color: var(--text-2); cursor: pointer;
+  padding: 0.55rem 0.9rem; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface);
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.1s; }
+.tab:hover { border-color: var(--cat); color: var(--text); }
+.tab:active { transform: scale(0.97); }
+.tab.active { background: var(--cat); border-color: var(--cat); color: #fff; box-shadow: 0 6px 16px -8px var(--cat); }
+.tab-ic { font-size: 1.1rem; }
+.tab-b { font-size: 0.72rem; font-weight: 700; padding: 0 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-2);
+  font-variant-numeric: tabular-nums; }
+.tab-b.full { background: var(--good); color: #fff; }
+.tab.active .tab-b { background: rgba(255,255,255,0.25); color: #fff; }
+.tab-dot { position: absolute; top: 5px; right: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--bad); }
+.tabpanel { max-width: 860px; margin: 0 auto; animation: rise 0.25s ease both; }
+.tabpanel .stack { display: grid; gap: 0.9rem; }
+
+@media (max-width: 600px) {
+  .tabs { margin: 0.2rem -0.6rem 0.6rem; padding: 0.45rem 0.5rem; gap: 0.3rem; overflow: visible; }
+  .tab { flex: 1 1 0; min-width: 0; flex-direction: column; gap: 0.05rem; padding: 0.4rem 0.15rem 0.35rem; font-size: 0.72rem; border-radius: 11px; }
+  .tab-ic { font-size: 1.25rem; line-height: 1.2; }
+  .tab-b { position: absolute; top: -6px; right: -3px; font-size: 0.62rem; padding: 0 5px; line-height: 1.5;
+    background: var(--surface); border: 1px solid var(--line); }
+  .tab.active .tab-b { background: var(--surface); color: var(--text); border-color: var(--cat); }
+  .tab-b.full, .tab.active .tab-b.full { background: var(--good); color: #fff; border-color: var(--good); }
+  .tab-dot { top: -3px; left: 4px; right: auto; }
+}
